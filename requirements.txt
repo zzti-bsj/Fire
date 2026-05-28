@@ -1,0 +1,4 @@
+outlines==0.1.14
+langchain-core
+langchain-openai
+pydantic

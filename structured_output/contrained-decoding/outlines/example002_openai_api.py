@@ -1,3 +1,6 @@
+"""
+outlines针对本地模型以及支持结构化输出(response_format参数)的openai api；
+"""
 import outlines
 import openai
 from typing import Literal
